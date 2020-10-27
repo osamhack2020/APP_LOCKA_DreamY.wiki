@@ -4,25 +4,19 @@
 
 Permission 허용 | 비허용시
 :---: | :---: 
-  | 
+![권한](https://user-images.githubusercontent.com/18081105/97311677-f42b1000-18a7-11eb-8261-a55369be5934.gif) | 
 
 ## Main Screen
 
-계산기 | 잠금 | 해제 | 일시해제 | 삭제
+앱 잠금 | 수동잠금 | 해제 | 일시해제 | 삭제
 :---: | :---: | :---: | :---:  | :---:  
-  |  |  |  | 
+![잠금화면](https://user-images.githubusercontent.com/18081105/97310069-29cef980-18a6-11eb-8ce7-7f45d3f9917c.gif) | ![수동잠금](https://user-images.githubusercontent.com/18081105/97310686-d7420d00-18a6-11eb-87a4-da8376493b8d.gif) | ![해제](https://user-images.githubusercontent.com/18081105/97311336-9991b400-18a7-11eb-8f23-79d9d4bc88b0.gif) | ![일시해제 (2)](https://user-images.githubusercontent.com/18081105/97309776-ce9d0700-18a5-11eb-95b2-c03b9f80cef2.gif) | 
 
 ## Calculation Screen
 
 D-day | 월급계산 | 확인 
 :---: | :---: | :---: 
   |  | 
-
-## LoginScreen
-
-해제코드 입력 | 틀릴 시
-:---: | :---: 
-  | 
 
 -   **앱 실행차단기능**
 -   **앱 디자인**
