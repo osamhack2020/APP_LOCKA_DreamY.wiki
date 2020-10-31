@@ -10,6 +10,10 @@ Permission 허용 | 비허용시
 
 ## 잠금/해제기능
 
+자동 반납 | 자동 불출
+:---: | :---: 
+![자동반납](https://user-images.githubusercontent.com/18081105/97774111-95f87880-1b98-11eb-8a84-1aa2eb95cb47.gif) | ![자동불출](https://user-images.githubusercontent.com/18081105/97774123-bb858200-1b98-11eb-830e-5290532a0528.gif)
+
 앱 실행차단 | 수동잠금 | 해제 | 일시해제
 :---: | :---: | :---: | :---: 
 ![잠금화면](https://user-images.githubusercontent.com/18081105/97310069-29cef980-18a6-11eb-8ce7-7f45d3f9917c.gif) | ![수동잠금](https://user-images.githubusercontent.com/18081105/97310686-d7420d00-18a6-11eb-87a4-da8376493b8d.gif) | ![로그인 성공](https://user-images.githubusercontent.com/18081105/97516654-f344cc00-19d6-11eb-9802-83b77b46181d.gif) | ![일시해제 (2)](https://user-images.githubusercontent.com/18081105/97309776-ce9d0700-18a5-11eb-95b2-c03b9f80cef2.gif)
